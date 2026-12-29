@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Utkarsh Dug — Signal Atlas</title>
+  <desc id="desc">Computer Science Engineering student exploring AI and machine learning, surrounded by a measured sound-wave illustration.</desc>
+  <style>
+    .pulse { transform-origin: 910px 205px; animation: breathe 8s ease-in-out infinite; }
+    .trace { stroke-dasharray: 8 13; animation: drift 24s linear infinite; }
+    .role { font-size: 21px; }
+    .tagline { font-size: 31px; }
+    .school { font-size: 19px; }
+    @media (max-width: 500px) {
+      .role { font-size: 35px; }
+      .tagline { font-size: 34px; }
+      .school { font-size: 29px; }
+    }
+    @keyframes breathe { 0%, 100% { opacity: .76; transform: scale(.98); } 50% { opacity: 1; transform: scale(1.02); } }
+    @keyframes drift { to { stroke-dashoffset: -252px; } }
+    @media (prefers-reduced-motion: reduce) { .pulse, .trace { animation: none; } }
+  </style>
+  <rect width="1200" height="400" rx="22" fill="#f6f5f0"/>
+  <path d="M32 0v400M1168 0v400" stroke="#e2e0d9"/>
+  <path d="M0 64h1200M0 336h1200" stroke="#e9e7e1"/>
+  <g fill="#6a55ae" font-family="Arial,Helvetica,sans-serif">
+    <text class="role" x="68" y="82" font-weight="700" letter-spacing="3">CSE STUDENT · AI &amp; ML</text>
+  </g>
+  <text x="64" y="184" fill="#171924" font-family="Arial,Helvetica,sans-serif" font-size="77" font-weight="700" letter-spacing="-3">UTKARSH DUG</text>
+  <text class="tagline" x="68" y="242" fill="#464957" font-family="Arial,Helvetica,sans-serif">Building ideas into intelligent solutions.</text>
+  <text class="school" x="69" y="315" fill="#6f7180" font-family="Arial,Helvetica,sans-serif" letter-spacing="1.5">DIPLOMA  /  GOVERNMENT POLYTECHNIC, SADALGA</text>
+  <g class="pulse" fill="none" stroke-linecap="round">
+    <circle cx="937" cy="198" r="141" stroke="#e5e0ee" stroke-width="1"/>
+    <circle cx="937" cy="198" r="112" stroke="#d5cee5" stroke-width="1"/>
+    <circle cx="937" cy="198" r="79" stroke="#b8add2" stroke-width="1"/>
+    <path d="M772 198h43l17-31 24 65 20-103 29 141 21-74 17 29h32l20-48 18 42 17-21h72" stroke="#7059b8" stroke-width="4"/>
+    <path class="trace" d="M777 198h323" stroke="#68751d" stroke-width="2"/>
+    <circle cx="937" cy="198" r="6" fill="#68751d" stroke="none"/>
+  </g>
+  <g fill="#68751d">
+    <circle cx="937" cy="57" r="3"/><circle cx="1078" cy="198" r="3"/>
+    <circle cx="937" cy="339" r="3"/><circle cx="795" cy="198" r="3"/>
+  </g>
+  <text x="1080" y="361" fill="#81818a" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="2">FIELD / 01</text>
+</svg>

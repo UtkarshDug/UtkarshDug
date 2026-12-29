@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Rental Price Prediction — multiple linear regression</title>
+  <desc id="desc">A measured scatter plot and fitted regression line represent rental price prediction.</desc>
+  <rect width="1200" height="440" rx="22" fill="#f6f5f0"/>
+  <path d="M32 0v440" stroke="#dfddd7"/>
+  <text x="66" y="68" fill="#66721d" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="3">PROJECT / 02</text>
+  <text x="66" y="142" fill="#171924" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="700" letter-spacing="-1">Rental Price Prediction</text>
+  <text x="68" y="202" fill="#4d4f5c" font-family="Arial,Helvetica,sans-serif" font-size="34">A fitted line through a field of property data.</text>
+  <text x="68" y="354" fill="#675891" font-family="Arial,Helvetica,sans-serif" font-size="30" letter-spacing="1">MULTIPLE LINEAR REGRESSION  ·  PROPERTY DATA</text>
+  <g transform="translate(748 63)">
+    <path d="M0 32h385M0 92h385M0 152h385M0 212h385M0 272h385M0 332h385" stroke="#e2dfd8"/>
+    <path d="M0 32v300M77 32v300M154 32v300M231 32v300M308 32v300M385 32v300" stroke="#e2dfd8"/>
+    <path d="M17 294L359 63" fill="none" stroke="#7059b8" stroke-width="4"/>
+    <g fill="#68751d">
+      <circle cx="40" cy="279" r="7"/><circle cx="75" cy="268" r="6"/><circle cx="108" cy="240" r="7"/>
+      <circle cx="142" cy="237" r="6"/><circle cx="172" cy="211" r="7"/><circle cx="207" cy="192" r="6"/>
+      <circle cx="241" cy="176" r="7"/><circle cx="278" cy="142" r="6"/><circle cx="316" cy="120" r="7"/>
+      <circle cx="345" cy="89" r="6"/>
+    </g>
+    <path d="M4 332h394M4 28v308" stroke="#73727a" stroke-width="2"/>
+  </g>
+  <path d="M68 385h1064" stroke="#dfddd7"/>
+</svg>

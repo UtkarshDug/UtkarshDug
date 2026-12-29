@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Voice Emotion Recognition — deep learning</title>
+  <desc id="desc">An audio waveform passes through a series of neural nodes, representing voice emotion recognition.</desc>
+  <rect width="1200" height="440" rx="22" fill="#101320"/>
+  <path d="M32 0v440" stroke="#272a3b"/>
+  <text x="66" y="68" fill="#dbe77a" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="3">PROJECT / 01</text>
+  <text x="66" y="142" fill="#f1f2f8" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="700" letter-spacing="-1">Voice Emotion Recognition</text>
+  <text x="68" y="202" fill="#b9bbca" font-family="Arial,Helvetica,sans-serif" font-size="34">Reading emotion in the shape of a voice.</text>
+  <text x="68" y="354" fill="#aaa0d1" font-family="Arial,Helvetica,sans-serif" font-size="30" letter-spacing="1">DEEP LEARNING  ·  AUDIO SIGNALS</text>
+  <g transform="translate(720 80)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 130h30l16-40 24 84 26-123 29 172 25-132 21 78 19-43h29" stroke="#a995ff" stroke-width="5"/>
+    <path d="M215 126C263 79 298 74 344 109S426 163 472 112" stroke="#5c5778" stroke-width="2" stroke-dasharray="7 10"/>
+    <path d="M215 126C263 173 298 178 344 143S426 89 472 140" stroke="#5c5778" stroke-width="2" stroke-dasharray="7 10"/>
+    <g fill="#dbe77a" stroke="none">
+      <circle cx="215" cy="126" r="7"/><circle cx="280" cy="93" r="6"/><circle cx="280" cy="159" r="6"/>
+      <circle cx="344" cy="109" r="7"/><circle cx="344" cy="143" r="7"/><circle cx="410" cy="96" r="6"/>
+      <circle cx="410" cy="156" r="6"/><circle cx="472" cy="112" r="7"/><circle cx="472" cy="140" r="7"/>
+    </g>
+    <circle cx="344" cy="126" r="103" stroke="#28263b"/>
+  </g>
+  <path d="M68 385h1064" stroke="#292c3b"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Tools in Utkarsh Dug's toolkit</title>
+  <desc id="desc">A signal-map grouping of web craft, programming languages, AI and machine learning, and Git tools.</desc>
+  <rect width="1200" height="330" rx="22" fill="#101320"/>
+  <path d="M42 165h1116" stroke="#303044" stroke-width="2"/>
+  <path d="M164 165v-54M446 165v54M754 165v-54M1036 165v54" stroke="#71668e" stroke-width="2"/>
+  <circle cx="164" cy="165" r="9" fill="#dbe77a"/><circle cx="446" cy="165" r="9" fill="#a995ff"/>
+  <circle cx="754" cy="165" r="9" fill="#dbe77a"/><circle cx="1036" cy="165" r="9" fill="#a995ff"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="72" y="68" fill="#a995ff" font-size="18" font-weight="700" letter-spacing="2">01 / WEB</text>
+    <text x="72" y="111" fill="#f1f2f8" font-size="31" font-weight="700">HTML · CSS</text>
+    <text x="343" y="234" fill="#dbe77a" font-size="18" font-weight="700" letter-spacing="2">02 / CODE</text>
+    <text x="343" y="277" fill="#f1f2f8" font-size="31" font-weight="700">Python · Java · C</text>
+    <text x="688" y="68" fill="#a995ff" font-size="18" font-weight="700" letter-spacing="2">03 / INFERENCE</text>
+    <text x="688" y="111" fill="#f1f2f8" font-size="31" font-weight="700">AI &amp; Machine Learning</text>
+    <text x="977" y="234" fill="#dbe77a" font-size="18" font-weight="700" letter-spacing="2">04 / VERSIONING</text>
+    <text x="977" y="277" fill="#f1f2f8" font-size="31" font-weight="700">Git · GitHub</text>
+  </g>
+  <path d="M164 111v44M446 175v44M754 111v44M1036 175v44" stroke="#353448"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Brain MRI Tumor Classification — AI-powered image classification</title>
+  <desc id="desc">A brain-like contour inside concentric MRI scan rings represents tumor classification.</desc>
+  <rect width="1200" height="440" rx="22" fill="#f6f5f0"/>
+  <path d="M32 0v440" stroke="#dfddd7"/>
+  <text x="66" y="68" fill="#66721d" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="3">PROJECT / 03</text>
+  <text x="66" y="142" fill="#171924" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="700" letter-spacing="-1">Brain MRI Tumor Classification</text>
+  <text x="68" y="202" fill="#4d4f5c" font-family="Arial,Helvetica,sans-serif" font-size="34">An image-classification study in medical AI.</text>
+  <text x="68" y="354" fill="#675891" font-family="Arial,Helvetica,sans-serif" font-size="30" letter-spacing="1">AI-POWERED  ·  MRI IMAGE CLASSIFICATION</text>
+  <g transform="translate(910 200)" fill="none" stroke-linecap="round">
+    <circle r="150" stroke="#e5e1d9"/><circle r="121" stroke="#d9d3e2"/>
+    <circle r="91" stroke="#c4bad7"/><circle r="62" stroke="#9e90ba"/>
+    <path d="M0-57c-17-24-54-16-56 13-27 4-34 34-15 51-5 25 21 43 43 31 16 22 47 17 55-4 23 3 39-23 27-43 15-24-6-52-30-48-5-21-19-28-24 0Z" stroke="#7059b8" stroke-width="4"/>
+    <path d="M0-49v90M-31-31c19 7 28 17 31 31M29-33C10-19 4-8 0 8M-31 35c14-11 24-17 31-17m30 18C17 23 10 20 0 18" stroke="#9888b8" stroke-width="2"/>
+    <circle cx="12" cy="-7" r="9" fill="#68751d" stroke="none"/>
+    <path d="M0-165v17M165 0h-17M0 165v-17M-165 0h17" stroke="#68751d" stroke-width="3"/>
+  </g>
+  <path d="M68 385h1064" stroke="#dfddd7"/>
+</svg>
