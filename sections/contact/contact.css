@@ -1,0 +1,21 @@
+.contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 76px; align-items: start; }
+.contact-copy h2 { margin: 0; font-size: clamp(2.6rem, 5vw, 4rem); line-height: 1.08; letter-spacing: -.055em; }
+.contact-links { display: grid; gap: 8px; margin-top: 30px; }
+.contact-links a { display: grid; grid-template-columns: 40px 1fr auto; align-items: center; gap: 12px; padding: 10px; border: 1px solid transparent; border-radius: 10px; transition: border-color .2s, background .2s; }
+.contact-links a:hover { border-color: var(--line); background: rgba(255,255,255,.025); }
+.contact-icon { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 9px; color: #b59cff; font-size: .72rem; font-weight: 850; }
+.contact-links small, .contact-links strong { display: block; }
+.contact-links small { color: #85899a; font-size: .58rem; letter-spacing: .11em; text-transform: uppercase; }
+.contact-links strong { color: #e1e1ea; font-size: .79rem; }
+.contact-links b { color: #9b8acb; }
+.contact-form { display: grid; gap: 17px; padding: 25px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.contact-form label { display: grid; gap: 7px; color: #d2d3df; font-size: .76rem; font-weight: 650; }
+.contact-form input, .contact-form textarea { width: 100%; border: 1px solid rgba(255,255,255,.09); border-radius: 8px; outline: none; background: #0c0f19; color: var(--text); font-size: .79rem; transition: border-color .2s, box-shadow .2s; }
+.contact-form input { height: 44px; padding: 0 12px; }
+.contact-form textarea { min-height: 125px; padding: 11px 12px; resize: vertical; }
+.contact-form input::placeholder, .contact-form textarea::placeholder { color: #696d7e; }
+.contact-form input:focus, .contact-form textarea:focus { border-color: #9076ef; box-shadow: 0 0 0 3px rgba(144,118,239,.12); }
+.contact-form .button { justify-self: start; }
+.form-note { margin: -7px 0 0; color: #85899a; font-size: .68rem; }
+@media (max-width: 600px) { .contact-grid { grid-template-columns: 1fr; gap: 32px; } .contact-form { padding: 18px; } .form-row { grid-template-columns: 1fr; } }

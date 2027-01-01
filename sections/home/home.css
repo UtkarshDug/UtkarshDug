@@ -1,0 +1,82 @@
+.hero {
+  position: relative;
+  min-height: 650px;
+  display: grid;
+  grid-template-columns: 1.12fr .88fr;
+  align-items: center;
+  gap: 64px;
+  padding-block: 82px 110px;
+}
+.hero-copy { max-width: 650px; }
+.hero-copy .eyebrow { display: flex; align-items: center; gap: 9px; }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: #77ddb1; box-shadow: 0 0 14px #77ddb1; }
+.hero h1 {
+  margin: 12px 0 8px;
+  font-size: clamp(3.25rem, 7vw, 5.8rem);
+  line-height: .96;
+  letter-spacing: -.075em;
+}
+.hero-role {
+  margin: 12px 0 18px;
+  color: #d8dbe6;
+  font-size: clamp(1.55rem, 3vw, 2.25rem);
+  font-weight: 650;
+  line-height: 1.25;
+}
+.hero-role span { color: transparent; -webkit-text-stroke: 1px #a899df; }
+.hero-description { max-width: 530px; margin: 0; color: var(--muted); }
+.button-row { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 30px; }
+.hero-visual { position: relative; min-height: 430px; display: grid; place-items: center; }
+.hero-glow {
+  position: absolute;
+  width: 390px;
+  height: 390px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(118, 91, 220, .32), rgba(77, 104, 207, .08) 58%, transparent 72%);
+  filter: blur(8px);
+}
+.portrait-frame {
+  position: relative;
+  width: min(320px, 75vw);
+  aspect-ratio: 4 / 4.8;
+  overflow: hidden;
+  padding: 8px;
+  border: 1px solid rgba(182, 167, 255, .42);
+  border-radius: 46% 46% 24px 24px;
+  background: linear-gradient(145deg, rgba(161, 107, 255, .42), rgba(78, 117, 255, .12));
+  box-shadow: 0 22px 70px rgba(65, 50, 155, .25);
+  transform: rotate(2deg);
+}
+.portrait-frame img { width: 100%; height: 100%; border-radius: inherit; object-fit: cover; object-position: center 34%; filter: saturate(.86) contrast(1.02); }
+.floating-card {
+  position: absolute;
+  right: -10px;
+  bottom: 32px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 15px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: rgba(20, 24, 39, .94);
+  box-shadow: 0 13px 38px rgba(0, 0, 0, .32);
+}
+.floating-card > span { color: #c7b6ff; font-size: 1.35rem; }
+.floating-card strong, .floating-card small { display: block; }
+.floating-card strong { font-size: .78rem; }
+.floating-card small { color: var(--muted); font-size: .66rem; }
+
+@media (max-width: 850px) {
+  .hero { min-height: 580px; grid-template-columns: 1.05fr .95fr; gap: 24px; }
+  .portrait-frame { width: 260px; }
+}
+@media (max-width: 600px) {
+  .hero { min-height: 0; grid-template-columns: 1fr; gap: 38px; padding-block: 62px 72px; }
+  .hero h1 { font-size: clamp(3.2rem, 15vw, 4.7rem); }
+  .hero-role { font-size: 1.45rem; }
+  .hero-description { font-size: .94rem; }
+  .hero-visual { min-height: 340px; }
+  .portrait-frame { width: 245px; }
+  .hero-glow { width: 310px; height: 310px; }
+  .floating-card { right: 1%; bottom: 20px; }
+}
