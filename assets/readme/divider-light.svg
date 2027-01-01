@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-labelledby="title">
-  <title id="title">Signal Atlas section divider</title>
-  <path d="M0 36h475l12-10 15 20 17-30 17 40 17-20h647" fill="none" stroke="#d8d3df" stroke-width="2"/>
-  <path d="M492 36h28l17-30 17 40 17-20h65" fill="none" stroke="#7059b8" stroke-width="2"/>
-  <circle cx="492" cy="36" r="4" fill="#68751d"/><circle cx="637" cy="36" r="4" fill="#68751d"/>
-</svg>
